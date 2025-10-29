@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- basic -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- mobile metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+    <!-- site metas -->
+    <title>SportPal</title>
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <!-- style css -->
+    <link rel="stylesheet" href="CSS/style.css">
+    <!-- Responsive-->
+    <link rel="stylesheet" href="CSS/responsive.css">
+    <!-- fevicon -->
+    <link rel="icon" href="images/fevicon.png" type="image/gif" />
+    <!-- Scrollbar Custom CSS -->
+    <link rel="stylesheet" href="CSS/jquery.mCustomScrollbar.min.css">
+    <!-- Tweaks for older IEs-->
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css"
+        media="screen">
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script><![endif]-->
+</head>
+<!-- body -->
+
+<style>
+    .logo {
+        height: 150px;
+        width: 150px;
+        margin-top: -1%;
+    }
+
+    .read_more {
+        border: #000 solid 2px;
+        background-color: transparent;
+        color: #000;
+        padding: 15px 0px;
+        width: 100%;
+        border-radius: 46px;
+        font-size: 19px;
+        max-width: 225px;
+        text-align: center;
+        display: inline-block;
+        transition: ease-in all 0.5s;
+        font-weight: 500;
+        text-transform: uppercase;
+    }
+
+    .read_more:hover {
+        background: white;
+        color: #fff !important;
+        transition: ease-in all 0.5s;
+    }
+
+    #button1,
+    #button2 {
+        background-color: red;
+        color: white;
+        border: none;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 24px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    #button1:hover,
+    #button2:hover {
+        color: black;
+        transform: scale(1.2);
+    }
+</style>
+
+<body class="main-layout">
+    <!-- loader  -->
+    <div class="loader_bg">
+        <div class="loader"><img src="images/loading.gif" alt="#" /></div>
+    </div>
+    <!-- end loader -->
+    <div id="mySidepanel" class="sidepanel">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+        <a href="http://localhost/Zavrsni-Sport/Login.php"><button id="button1">Login</button></a>
+        <a href="http://localhost/Zavrsni-Sport/Register1.php"><button id="button2">Register</button></a>
+
+    </div>
+    <!-- header -->
+    <header>
+        <!-- header inner -->
+        <div class="header">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col logo_section">
+                        <div class="full">
+                            <div class="center-desk">
+                                <div class="logo">
+                                    <a><img src="images/logoo.png" /></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-9 col-lg-9 col-md-9 col-sm-9">
+                        <div class="right_bottun">
+                            <div class="overlay"></div>
+                            <button class="openbtn" onclick="openNav()"><img src="images/menu_icon.png" alt="#" />
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- end header inner -->
+    <!-- end header -->
+    <!-- banner -->
+    <section class="banner_main">
+        <div id="banner1" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#banner1" data-slide-to="0" class="active"></li>
+                <li data-target="#banner1" data-slide-to="1"></li>
+                <li data-target="#banner1" data-slide-to="2"></li>
+
+            </ol>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="container">
+                        <div class="carousel-caption">
+                            <div class="text-bg">
+                                <h1>Football<span class="midil_img"></span></h1>
+                                <figure><img src="images/football.png" alt="#" /></figure>
+                                <p>FInd yourself some people to play a nice game of football with! </p>
+                                <a class="read_more"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="container">
+                        <div class="carousel-caption">
+                            <div class="text-bg">
+                                <h1>Badminton<span class="midil_img"> </span></h1>
+                                <figure><img src="images/badminton.png" alt="#" /></figure>
+                                <p>Find yourself a player to play singles or doubles with or against!</p>
+                                <a class="read_more"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="container">
+                        <div class="carousel-caption">
+                            <div class="text-bg">
+                                <h1>Tennis<span class="midil_img"></span></h1>
+                                <figure><img src="images/teniss.jpg" alt="#" /></figure>
+                                <p>Find yourself a player to play singles or doubles with or against!</p>
+                                <a class="read_more"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <a class="carousel-control-prev" href="#banner1" role="button" data-slide="prev">
+                    <i class="fa fa-arrow-left" aria-hidden="true"></i>
+                </a>
+                <a class="carousel-control-next" href="#banner1" role="button" data-slide="next">
+                    <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+    </section>
+    <!-- end banner -->
+    <!-- about section -->
+    <div id="about" class="about afbecros">
+        <div class="container">
+            <div class="row ">
+                <div class="col-md-12">
+                    <div class="titlepage">
+                        <h2>About</h2>
+                        <figure><img src="images/logoo.png" alt="#" /></figure>
+                        <p>SportPal is a website that helps people who enjoy different types of sports to connect and
+                            find
+                            other people to play all kinds of sports with.Sportal includes many features like adding
+                            people as
+                            a friend,the ability to post that you are in need friends to play with and many more
+                            features.</p>
+                        <a class="read_more"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- about section -->
+    <!-- classes section -->
+    <div class="classes afbecros">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="titlepage">
+                        <h2> Available Sports</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="classes_box">
+                        <figure><img src="images/teniss.jpg" alt="#" style="height: 400px;" /></figure>
+                        <h3>Tennis</h3>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="classes_box">
+                        <figure><img src="images/badminton.png" alt="#" style="height: 400px;" /></figure>
+                        <h3>Badminton</h3>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="classes_box">
+                        <figure><img src="images/football.png" alt="#" style="height: 400px;" /></figure>
+                        <h3>Football</h3>
+                    </div>
+                </div>
+
+                <div class="col-md-12">
+                    <div class="p_fulltext">
+                        <p>Currently there are 3 sports that you can choose from;Tennis,football and badminton.By
+                            selecting
+                            any of these available sports whilst making an account you will find other users who have
+                            selected
+                            the same sport.</p>
+                        <a class="read_more"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- classes section -->
+    <!-- testimonial section -->
+    <div id="testimonial" class="testimonial afbecros">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="titlepage">
+                        <h2>Testimonials</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div id="myCarousel" class="carousel slide testimonial_Carousel " data-ride="carousel">
+                        <ol class="carousel-indicators">
+                            <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+                            <li data-target="#myCarousel" data-slide-to="1"></li>
+                            <li data-target="#myCarousel" data-slide-to="2"></li>
+                        </ol>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="container">
+                                    <div class="carousel-caption ">
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="testimonial_box">
+                                                    <h3>SportPal</h3>
+                                                    <p>SportPal is an innovative platform designed to bring together
+                                                        sports enthusiasts who share a common passion for physical
+                                                        activity and recreation. By providing a user-friendly interface,
+                                                        SportPal facilitates connections among individuals seeking
+                                                        companionship for various sports activities. Whether it's a game
+                                                        of tennis, football, or badminton, users can easily find
+                                                        like-minded partners to engage in their favorite sports.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="container">
+                                    <div class="carousel-caption">
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="testimonial_box">
+                                                    <h3>Connecting</h3>
+                                                    <p>At the heart of SportPal lies its mission to break down barriers
+                                                        and promote inclusivity in sports participation. By connecting
+                                                        users based on their preferred sports and locations, the
+                                                        platform fosters a sense of camaraderie and encourages
+                                                        collaboration among individuals from diverse backgrounds.
+                                                        Whether users are seasoned athletes or casual enthusiasts.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="container">
+                                    <div class="carousel-caption">
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="testimonial_box">
+                                                    <h3>Purpose</h3>
+                                                    <p>Furthermore, SportPal serves as a hub for sports-related
+                                                        information and resources, offering users valuable insights into
+                                                        local sports facilities, upcoming events, and training
+                                                        opportunities. Through its comprehensive database and
+                                                        interactive features, the platform empowers users to explore new
+                                                        sports, expand their networks, and stay informed about the
+                                                        latest trends in the sports community.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a class="carousel-control-prev" href="#myCarousel" role="button" data-slide="prev">
+                            <i class='fa fa-angle-left'></i>
+                        </a>
+                        <a class="carousel-control-next" href="#myCarousel" role="button" data-slide="next">
+                            <i class='fa fa-angle-right'></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end testimonial section -->
+    <!-- contact section -->
+
+    <footer>
+        <div class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 offset-md-2">
+                        <div class="fid_box">
+                            <li><a href="#"><i class="fa fa-phone" aria-hidden="true"></i></a><br>+385 123 456
+                            </li>
+                            <li><a href="#"><i class="fa fa-envelope" aria-hidden="true"></i></a><br>
+                                Sportpal@gmail.com
+                            </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <p>© 2024 All Rights Reserved.</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- end footer -->
+    <!-- Javascript files-->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery-3.0.0.min.js"></script>
+    <!-- sidebar -->
+    <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script src="js/custom.js"></script>
+    <script>
+        function openNav() {
+            document.getElementById("mySidepanel").style.width = "250px";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidepanel").style.width = "0";
+        }
+    </script>
+
+
+
+</body>
+
+</html>
