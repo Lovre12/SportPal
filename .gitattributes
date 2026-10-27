@@ -1,0 +1,5 @@
+# Third-party libraries and assets: excluded from GitHub's language statistics
+CSS/** linguist-vendored
+fonts/** linguist-vendored
+js/** linguist-vendored
+JS/** linguist-vendored
